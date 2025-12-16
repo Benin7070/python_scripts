@@ -1,3 +1,7 @@
+"""___________This is an CLI based finance tracker application____________"""
+
+
+
 from datetime import datetime
 import csv
 
@@ -104,3 +108,4 @@ while e:
         case 4:
             print("You are exiting the application")
             e=0
+
