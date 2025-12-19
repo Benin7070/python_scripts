@@ -1,0 +1,23 @@
+# Root ignores
+.vscode/
+.DS_Store
+node_modules/
+.env
+.env.*
+package-lock.json
+pnpm-lock.yaml
+dist/
+build/
+*.log
+*.sqlite3
+__pycache__/
+*.pyc
+.venv/
+.idea/
+
+# frontend build output
+/frontend/.next
+/frontend/.vercel
+
+# backend virtualenvs
+/backend/.venv
